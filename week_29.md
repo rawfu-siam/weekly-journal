@@ -18,3 +18,11 @@ learned - started project - "sop-proposal-copilot" from scratch
 **What I did -**
 pushed .gitignore file of project "sop-proposal-copilot"
 ---
+## Day 199  (07 December 2026)
+
+**What I learned -**
+learned - due to some mistakes had to restarted project - "sop-proposal-copilot" from scratch
+once again
+**What I did -**
+pushed .gitignore and pyproject.toml file of project "sop-proposal-copilot"
+---
