@@ -16,3 +16,12 @@ once again
 **What I did -**
 pushed full config/settings.py file of project "sop-proposal-copilot"
 ---
+## Day 206  (15 December 2026)
+
+**What I learned -**
+learned - not any specific lesson 
+once again
+**What I did -**
+got admitted into North South University of Bangladesh taking CSE!
+So thats a start of a new journey in my career!
+---
