@@ -25,3 +25,11 @@ once again
 got admitted into North South University of Bangladesh taking CSE!
 So thats a start of a new journey in my career!
 ---
+## Day 207  (18 December 2026)
+
+**What I learned -**
+learned - working on project - "sop-proposal-copilot" 
+once again
+**What I did -**
+pushed part of utils/logger.py file of project "sop-proposal-copilot"
+---
